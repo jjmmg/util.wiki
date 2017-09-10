@@ -5,11 +5,11 @@
   * New repository  
     `mkdir <repo> && cd <repo>`  
     `git init`  
-    `git remote add –f --no-checkout <name> <url>`  
+    `git remote add –f <name> <url>`  
     `git config core.sparsecheckout true`  
     `echo some/dir/ >> .git/info/sparse-checkout`  
     `echo another/sub/tree >> .git/info/sparse-checkout`  
-    `git pull <remote> <branch>`
+    `git pull --depth=1 <remote> <branch>`
   * Existing repository  
     `git config core.sparsecheckout true`  
     `echo some/dir/ >> .git/info/sparse-checkout`  
